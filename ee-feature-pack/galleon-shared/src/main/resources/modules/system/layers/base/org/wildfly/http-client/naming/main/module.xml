@@ -24,5 +24,7 @@
         <module name="org.wildfly.security.elytron"/>
         <module name="org.wildfly.http-client.ejb" optional="true" services="import" />
         <module name="org.wildfly.naming-client"/>
+        <module name="jakarta.transaction.api"/>
+        <module name="org.wildfly.transaction.client"/>
     </dependencies>
 </module>
